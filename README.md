@@ -2,6 +2,14 @@
 
 A native Apple Silicon macOS 26 (Tahoe) menu bar app for fast, **one-shot** quick questions to any local or custom AI endpoint — styled with native macOS **Liquid Glass** (`NSGlassEffectView`).
 
+### Prompt (`⌥Space`)
+
+![qq prompt bar](docs/screenshots/prompt.png)
+
+### One-Shot Formatted Response
+
+![qq formatted response](docs/screenshots/response.png)
+
 ## Highlights
 - **Lives in the menu bar** (`LSUIElement` — no Dock icon) with a custom geometric Retina **`qq`** monogram glyph.
 - **Spotlight-style floating Liquid Glass panel** (`NSGlassEffectView`, Standard or Ultra-Clear glass).
